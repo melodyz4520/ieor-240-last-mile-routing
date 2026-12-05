@@ -1,0 +1,86 @@
+[
+  {
+    "instance": "RouteID_b00d83b9-7c51-4941-9afc-89096f0279c3",
+    "starts": 1,
+    "cost": 7458.1,
+    "seconds": 0.022361167008057237,
+    "improvement_pct": 5.068543716507756
+  },
+  {
+    "instance": "RouteID_b00d83b9-7c51-4941-9afc-89096f0279c3",
+    "starts": 2,
+    "cost": 7458.1,
+    "seconds": 0.034900334023404866,
+    "improvement_pct": 5.068543716507756
+  },
+  {
+    "instance": "RouteID_b00d83b9-7c51-4941-9afc-89096f0279c3",
+    "starts": 5,
+    "cost": 7408.9000000000015,
+    "seconds": 0.08092433301499113,
+    "improvement_pct": 5.694792714127484
+  },
+  {
+    "instance": "RouteID_b00d83b9-7c51-4941-9afc-89096f0279c3",
+    "starts": 10,
+    "cost": 7344.700000000001,
+    "seconds": 0.1425772089860402,
+    "improvement_pct": 6.5119712841922865
+  },
+  {
+    "instance": "RouteID_113e6f1b-57cd-4ba8-a049-8bd099bf0e28",
+    "starts": 1,
+    "cost": 4754.8,
+    "seconds": 0.011454541003331542,
+    "improvement_pct": -0.12002274115094913
+  },
+  {
+    "instance": "RouteID_113e6f1b-57cd-4ba8-a049-8bd099bf0e28",
+    "starts": 2,
+    "cost": 4754.8,
+    "seconds": 0.02507887501269579,
+    "improvement_pct": -0.12002274115094913
+  },
+  {
+    "instance": "RouteID_113e6f1b-57cd-4ba8-a049-8bd099bf0e28",
+    "starts": 5,
+    "cost": 4683.0,
+    "seconds": 0.06792783399578184,
+    "improvement_pct": 1.3918426649259907
+  },
+  {
+    "instance": "RouteID_113e6f1b-57cd-4ba8-a049-8bd099bf0e28",
+    "starts": 10,
+    "cost": 4639.599999999999,
+    "seconds": 0.1387123329914175,
+    "improvement_pct": 2.305700027373625
+  },
+  {
+    "instance": "RouteID_8371ed62-1ad1-42f8-9796-c4e21d8d365e",
+    "starts": 1,
+    "cost": 6079.399999999998,
+    "seconds": 0.007879915996454656,
+    "improvement_pct": 4.342763634074975
+  },
+  {
+    "instance": "RouteID_8371ed62-1ad1-42f8-9796-c4e21d8d365e",
+    "starts": 2,
+    "cost": 6079.399999999998,
+    "seconds": 0.02742287499131635,
+    "improvement_pct": 4.342763634074975
+  },
+  {
+    "instance": "RouteID_8371ed62-1ad1-42f8-9796-c4e21d8d365e",
+    "starts": 5,
+    "cost": 6079.399999999998,
+    "seconds": 0.05283841700293124,
+    "improvement_pct": 4.342763634074975
+  },
+  {
+    "instance": "RouteID_8371ed62-1ad1-42f8-9796-c4e21d8d365e",
+    "starts": 10,
+    "cost": 6076.5999999999985,
+    "seconds": 0.10890116600785404,
+    "improvement_pct": 4.3868206564496415
+  }
+]
